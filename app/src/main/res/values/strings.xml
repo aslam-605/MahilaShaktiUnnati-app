@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">MahilaShaktiUnnati</string>
+
+    <!-- Member Screen -->
+    <string name="add_member">Add Member</string>
+    <string name="member_photo">Member Photo</string>
+    <string name="member_name_placeholder">John Doe</string>
+    <string name="member_phone_placeholder">+91 98765 43210</string>
+    <string name="more_options">More Options</string>
+
+    <!-- Add Member Dialog -->
+    <string name="add_new_member">Add New Member</string>
+    <string name="member_name">Member Name</string>
+    <string name="member_phone">Phone Number</string>
+    <string name="photo_uri">Photo URI (Optional)</string>
+    <string name="photo_uri_helper">Enter image URL or file path</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_member">Save Member</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="financial_summary">Financial Summary</string>
+    <string name="member_breakdown">Member Breakdown</string>
+    <string name="search_member">Search member</string>
+    <string name="share_on_whatsapp">Share on WhatsApp</string>
+    <string name="share_summary">Share Summary</string>
+    <string name="copy_summary">Copy Summary</string>
+    <string name="summary_copied">Summary copied to clipboard</string>
+    <string name="whatsapp_not_found">WhatsApp not installed. Opening regular share.</string>
+    <string name="total_members">Total Members</string>
+    <string name="active_members">Active Members</string>
+    <string name="no_members_found">No members match this search.</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_members">Members</string>
+    <string name="tab_savings">Savings</string>
+    <string name="tab_loans">Loans</string>
+    
+    <!-- Loans and Savings -->
+    <string name="add_loan">Add Loan</string>
+    <string name="edit_loan">Edit Loan</string>
+    <string name="add_savings">Add Savings</string>
+    <string name="edit_savings">Edit Savings</string>
+    <string name="select_member">Select Member</string>
+    <string name="principal_amount">Principal Amount</string>
+    <string name="principal_amount_helper">Enter loan principal amount</string>
+    <string name="interest_rate_percent">Interest Rate (%)</string>
+    <string name="interest_rate_helper">Enter interest rate per annum</string>
+    <string name="time_period_months">Time Period (Months)</string>
+    <string name="time_period_helper">Enter loan duration in months</string>
+    <string name="months">months</string>
+    <string name="amount">Amount</string>
+    <string name="savings_amount_helper">Enter savings amount</string>
+    <string name="date">Date</string>
+    <string name="select_date">Select Date</string>
+    <string name="status">Status</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add_member"
+        android:title="Add Member"
+        android:icon="@drawable/ic_add"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_view_all_members"
+        android:title="View All Members"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_member_stats"
+        android:title="Member Statistics"
+        app:showAsAction="never" />
+
+</menu>
+

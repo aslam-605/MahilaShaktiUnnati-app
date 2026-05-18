@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Rounded Image Style (Circle) -->
+    <style name="RoundImageStyle">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Circle Button Style -->
+    <style name="CircleButtonStyle">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

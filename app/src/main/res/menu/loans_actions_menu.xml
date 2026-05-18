@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add_loan"
+        android:title="Add Loan"
+        android:icon="@drawable/ic_add"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_view_all_loans"
+        android:title="View All Loans"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_loan_report"
+        android:title="Loan Report"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_pending_loans"
+        android:title="Pending Loans Only"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_paid_loans"
+        android:title="Paid Loans Only"
+        app:showAsAction="never" />
+
+</menu>
+
